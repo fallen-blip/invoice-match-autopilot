@@ -54,6 +54,18 @@ class Checked:
         return not self.misread and not self.sums_wrong
 
 
+def ids_on(page_text: str) -> set[str]:
+    """What could be an invoice number: a cell of its own or after a colon, with at least four digits, that is not a
+    date, a delivery note, an order, an account or a tax id."""
+    found = set()
+    for cell in re.split(r"[:#|\n]+", page_text):
+        token = cell.replace(" ", "").strip(".,;")
+        if re.fullmatch(r"[A-Z0-9][A-Z0-9/-]{4,19}", token) and len(digits(token)) >= 4 and \
+                not re.fullmatch(r"DN\d+|45\d{8}|\d{12,}|(GSTIN)?[A-Z0-9]{15}", token):
+            found.add(squeeze(token))
+    return found
+
+
 def _close(a: Decimal, b: Decimal) -> bool:
     return abs(a - b) <= TWO_CENTS
 
@@ -77,7 +89,10 @@ def read_row(row: str, below: str, mark: str) -> tuple[Line | None, bool]:
                 amounts.append(value)
             else:  # quantity, line number or HSN code, the arithmetic below knows which
                 after = cells[k + 1].upper() if k + 1 < len(cells) else ""
-                counts.append((value, m.group(2) or (after if after in UNITS else "")))
+                unit = m.group(2) or (after if after in UNITS else "")
+                counts.append((value, unit))
+                if re.fullmatch(r"\d{1,3}([.,]\d{3})+", m.group(1)):  # 1.800 can be 1,800 after a bad scan
+                    counts.append((Decimal(digits(m.group(1))), unit))
         elif cell.upper() in UNITS or re.fullmatch(r"\w{1,4}\s?(EA|BOX|ROLL)", cell.upper()):
             continue  # a unit, or a quantity that OCR made unreadable, such as BOEA for 80 EA
         elif not code and (m := CODE.fullmatch(cell.upper())):
@@ -121,16 +136,15 @@ def check(r: Reading, page: Page) -> Checked:
     if r.error:
         c.misread.append(r.error)
         return c
-    rows, flat = page.text.split("\n"), squeeze(page.text)
+    rows = page.text.split("\n")
     mark = decimal_mark(page.text)
 
     def row(n: int) -> str:
         return rows[n - 1] if 0 < n <= len(rows) else ""
 
-    number = squeeze(r.invoice_no)
-    if not re.search(r"\d", number) or number not in flat or number == c.po_no:
+    if squeeze(r.invoice_no) not in ids_on(page.text):
         c.misread.append("no believable invoice number")
-    if c.po_no and c.po_no not in flat:
+    if c.po_no and c.po_no not in squeeze(page.text):
         c.misread.append("order number is not on the page")
 
     values = []
@@ -145,12 +159,13 @@ def check(r: Reading, page: Page) -> Checked:
     for n in sorted(set(r.items)):
         ln, sound = read_row(row(n), row(n + 1), mark)
         if ln is None:
-            c.misread.append(f"row {n} is not a billed line")
-            continue
+            continue  # a header or a code row. If a real line is missing instead, the sum below will not close.
         ln.confidence = min([v for s, v in page.confidence.items() if s in row(n)] or [1.0])
         c.lines.append(ln)
         if not sound:
             bad.append(len(c.lines) - 1)
+    if not c.lines:
+        c.misread.append("no billed line found")
     if c.misread:
         return c
 

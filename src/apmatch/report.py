@@ -21,7 +21,7 @@ def write(r: dict, folder: str = "results") -> str:
              _row("Autopilot", t["autopilot"]), _row("Autopilot, PDFs only", t["autopilot_pdf"]),
              _row("Autopilot, scans only", t["autopilot_scan"]),
              _row("Without the confidence threshold", t["no_threshold"]),
-             _row("First reader only, no second model", t["small_model_only"])]
+             _row("First reader only, no second model", t["first_reader_only"])]
     if t["llm_decides"]["invoices"]:
         lines += [_row("The same model decides alone", t["llm_decides"]),
                   _row("Autopilot on the same invoices", t["autopilot_same_invoices"])]
@@ -35,7 +35,7 @@ def write(r: dict, folder: str = "results") -> str:
     lines += [f"| {a:.3f} | {b} | {c} | {d:.2%} |" for a, b, c, d in th["steps"]]
     lines += ["", "## Reading", "", "| Reader | Invoices | Passed the page checks | Of those, every number right | "
               "Median seconds |", "|---|---:|---:|---:|---:|"]
-    names = {"small_pdf": "First reader, PDFs", "small_scan": "First reader, scans",
+    names = {"first_pdf": "First reader, PDFs", "first_scan": "First reader, scans",
              "final_pdf": "With second reader, PDFs", "final_scan": "With second reader, scans"}
     lines += [f"| {names[k]} | {v['invoices']} | {v['passed_checks']} | {v['passed_and_right']} "
               f"| {v['median_seconds']} |" for k, v in q.items() if k in names]

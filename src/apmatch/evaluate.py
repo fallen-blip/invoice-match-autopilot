@@ -82,15 +82,15 @@ class Experiment:
     def __init__(self):
         self.truth, self.pages = store.load_truth(), store.load_pages()
         self.books = Books(*store.load_master())
-        self.small = store.load_readings("read_first.jsonl")
+        self.first = store.load_readings("read_first.jsonl")
         self.final = final_readings()
-        self.ids = {name: [i for i in sorted(self.small) if split_of(i) == name] for name in SPLITS}
+        self.ids = {name: [i for i in sorted(self.first) if split_of(i) == name] for name in SPLITS}
         self.checked = {i: check(self.final[i], self.pages[i]) for i in self.final}
-        self.checked_small = {i: check(self.small[i], self.pages[i]) for i in self.small}
+        self.checked_first = {i: check(self.first[i], self.pages[i]) for i in self.first}
         self.model = ItemModel().fit(*training_pairs(self.ids["tuning"], self.truth, self.checked, self.books))
 
-    def decisions(self, split: str, threshold: float, small_only: bool = False) -> list[Decision]:
-        readings, checked = (self.small, self.checked_small) if small_only else (self.final, self.checked)
+    def decisions(self, split: str, threshold: float, first_only: bool = False) -> list[Decision]:
+        readings, checked = (self.first, self.checked_first) if first_only else (self.final, self.checked)
         return [decide(i, self.pages[i], readings[i], self.books, self.model, threshold, checked[i])
                 for i in self.ids[split]]
 
@@ -118,7 +118,7 @@ def run(out_dir: str = "results") -> dict:
     test = x.ids["test"]
     full = x.decisions("test", choice.threshold)
     no_threshold = x.decisions("test", 0.0)
-    small_only = x.decisions("test", choice.threshold, small_only=True)
+    first_only = x.decisions("test", choice.threshold, first_only=True)
     alone = x.llm_decides(test)
     scans = [i for i in test if x.pages[i].ocr]
     result = {
@@ -128,7 +128,7 @@ def run(out_dir: str = "results") -> dict:
         "test": {
             "autopilot": score(full, x.truth),
             "no_threshold": score(no_threshold, x.truth),
-            "small_model_only": score(small_only, x.truth),
+            "first_reader_only": score(first_only, x.truth),
             "llm_decides": score(alone, x.truth),
             "autopilot_same_invoices": score(subset(full, [d.invoice_id for d in alone]), x.truth),
             "autopilot_pdf": score(subset(full, set(test) - set(scans)), x.truth),
@@ -148,7 +148,7 @@ def run(out_dir: str = "results") -> dict:
 
 def reading_quality(x: Experiment) -> dict:
     out = {}
-    for name, readings, checked in (("small", x.small, x.checked_small), ("final", x.final, x.checked)):
+    for name, readings, checked in (("first", x.first, x.checked_first), ("final", x.final, x.checked)):
         for kind in ("pdf", "scan"):
             ids = [i for i in x.ids["test"] if x.pages[i].ocr == (kind == "scan")]
             passed = [i for i in ids if checked[i].ok]
@@ -156,7 +156,7 @@ def reading_quality(x: Experiment) -> dict:
             out[f"{name}_{kind}"] = {"invoices": len(ids), "passed_checks": len(passed), "passed_and_right": len(exact),
                                      "median_seconds": _median([readings[i].seconds for i in ids])}
     test = x.ids["test"]
-    second = [i for i in test if x.final[i].model != x.small[i].model]
+    second = [i for i in test if x.final[i].model != x.first[i].model]
     out["second_reader_share"] = len(second) / len(test) if test else 0
     return out
 

@@ -21,7 +21,7 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
 from .checks import Line
-from .numbers import squeeze
+from .numbers import digits, squeeze
 from .world import POLine
 
 NUMBER = re.compile(r"\d+(?:[.,]\d+)?")
@@ -37,14 +37,23 @@ def _abbreviates(token: str, word: str) -> bool:
     return all(ch in rest for ch in token)
 
 
+def _explained(token: str, words: list[str], flat: str, initials: str) -> bool:
+    if token in flat or (len(token) > 1 and token in initials) or any(_abbreviates(token, w) for w in words):
+        return True
+    # OCR glues words together: PWRCBL is PWR and CBL.
+    return any(all(p in flat or any(_abbreviates(p, w) for w in words) for p in (token[:i], token[i:]))
+               for i in range(2, len(token) - 1))
+
+
 def compare(printed: str, item: str) -> list[float]:
     p, q = printed.upper(), item.upper()
     np_, nq = (Counter(x.replace(",", ".") for x in NUMBER.findall(t)) for t in (p, q))
     words, tokens = re.findall(r"[A-Z]+", q), re.findall(r"[A-Z]+", p)
     flat_p, flat_q = squeeze(p), squeeze(q)
     initials = "".join(w[0] for w in words)
-    explained = [t in flat_q or (len(t) > 1 and t in initials) or any(_abbreviates(t, w) for w in words)
-                 for t in tokens]
+    explained = [_explained(t, words, flat_q, initials) for t in tokens]
+    if digits(p) == digits(q):  # also when OCR lost a space or a dot: 60052RS is 6005 2RS
+        np_ = nq
     joined = [initials[i:i + len(t)] for t in tokens if len(t) > 1 for i in [initials.find(t)] if i >= 0]
     covered = [w in flat_p or any(_abbreviates(t, w) for t in tokens) for w in words]
     missing = len(words) - sum(covered) - sum(len(j) for j in joined)

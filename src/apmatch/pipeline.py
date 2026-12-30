@@ -1,4 +1,4 @@
-"""Runs the steps over a folder of invoices: read, let a small model extract, check, call the larger model if needed."""
+"""Runs the steps over a folder of invoices: read, let a model mark the rows, check, ask a larger model if needed."""
 
 from __future__ import annotations
 
@@ -11,9 +11,10 @@ from .decide import Books
 from .extract import Reading, read_invoice
 from .llm import LLM
 
-# Numbers 1 to 200 train the item model, 201 to 500 set the threshold, 501 to 800 are the test.
+# Numbers 1 to 100 were used to try out prompts and are left out. 101 to 200 train the item model, 201 to 500 set the
+# threshold, 501 to 800 are the test.
 # 801 to 860 come from suppliers with layouts that appear nowhere else.
-SPLITS = {"tuning": (1, 200), "calibration": (201, 500), "test": (501, 800), "new layouts": (801, 860)}
+SPLITS = {"tuning": (101, 200), "calibration": (201, 500), "test": (501, 800), "new layouts": (801, 860)}
 
 
 def split_of(invoice_id: str) -> str:
@@ -31,8 +32,8 @@ def extract_all(llm: LLM, out: str, ids: list[str]) -> None:
 
 
 def needs_second_reader(ids: list[str], first: str = "read_first.jsonl") -> list[str]:
-    pages, small = store.load_pages(), store.load_readings(first)
-    return [i for i in ids if i in small and not check(small[i], pages[i]).ok]
+    pages, readings = store.load_pages(), store.load_readings(first)
+    return [i for i in ids if i in readings and not check(readings[i], pages[i]).ok]
 
 
 def final_readings(first: str = "read_first.jsonl", second: str = "read_second.jsonl") -> dict[str, Reading]:

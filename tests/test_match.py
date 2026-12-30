@@ -10,6 +10,12 @@ def test_abbreviations_are_understood():
     assert (missing, added, unexplained) == (0, 0, 0)
 
 
+def test_words_glued_together_by_ocr():
+    assert compare("BRG 60052RS", "Ball bearing 6005 2RS")[:2] == [0, 0]
+    missing, added, _, unexplained, _ = compare("PWRCBL3X2.5SQPVC", "Power cable 3x2.5 sqmm PVC")
+    assert (missing, added, unexplained) == (0, 0, 0)
+
+
 def test_another_size_or_material_counts_as_a_difference():
     assert compare("HX BLT M8X45 ZP", "Hex bolt M8x40 zinc plated")[:2] == [1, 1]
     assert compare("HX BLT M8X40 SS304", "Hex bolt M8x40 zinc plated")[1] == 1

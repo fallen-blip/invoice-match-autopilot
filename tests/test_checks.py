@@ -1,10 +1,10 @@
-"""The model may point at the wrong row, skip one or invent a number. These tests do that and expect it to be caught."""
+"""The model may point at the wrong row or skip one. These tests do that and expect it to be caught."""
 
 from decimal import Decimal
 
 import pytest
 
-from apmatch.checks import check, read_row
+from apmatch.checks import check, ids_on, read_row
 from apmatch.extract import EXAMPLE_JSON, EXAMPLE_PAGE, Reading, parse
 from apmatch.llm import Reply
 from apmatch.page import Page
@@ -36,6 +36,7 @@ def test_a_right_reading_passes():
 def test_the_example_in_the_prompt_is_right():
     e = EXAMPLE_JSON
     c = check(Reading(e["invoice_no"], e["po_no"], e["items"], e["totals"]), Page(EXAMPLE_PAGE, False))
+    assert (c.invoice_no, c.po_no) == ("ST/26/0042", "4511000009")
     assert c.ok and len(c.lines) == 3 and c.total == Decimal("1505857.00")
 
 
@@ -51,26 +52,43 @@ def test_any_column_order(row):
     assert (ln.code, ln.text, ln.unit) == ("HD2147", "Hex bolt M8x40", "EA")
 
 
-@pytest.mark.parametrize("items, problem", [
-    ([4, 5, 7], "row 4 is not a billed line"), ([5, 7, 8], "row 8 is not a billed line"),
-    ([5, 7, 99], "row 99 is not a billed line"),
-])
-def test_wrong_rows(items, problem):
-    assert problem in check(reading(items=items), Page(TEXT, False)).misread
+@pytest.mark.parametrize("items", [[4, 5, 7], [5, 6, 7, 8], [5, 7, 99], [5, 5, 7]])
+def test_rows_that_are_no_lines_do_no_harm(items):
+    c = check(reading(items=items), Page(TEXT, False))
+    assert c.ok and len(c.lines) == 2
 
 
-def test_a_skipped_line_breaks_the_sum():
-    assert check(reading(items=[5]), Page(TEXT, False)).sums_wrong
+@pytest.mark.parametrize("items", [[5], [6, 7]])
+def test_a_skipped_line_breaks_the_sum(items):
+    assert check(reading(items=items), Page(TEXT, False)).sums_wrong
+
+
+def test_nothing_found():
+    assert check(reading(items=[1]), Page(TEXT, False)).misread == ["no billed line found"]
 
 
 def test_mixed_up_totals_break_the_sum():
     assert check(reading(totals=[8, 10, 9]), Page(TEXT, False)).sums_wrong
 
 
-@pytest.mark.parametrize("changes", [{"invoice_no": "ST/26/0043"}, {"invoice_no": "Star Tools"},
-                                     {"invoice_no": "4511000009"}, {"po_no": "4511000008"}])
+@pytest.mark.parametrize("changes", [{"invoice_no": v} for v in ("ST/26/0043", "Star Tools", "4511000009", "INVOICE")] +
+                         [{"po_no": "4511000008"}])
 def test_invented_or_confused_numbers(changes):
     assert check(reading(**changes), Page(TEXT, False)).misread
+
+
+@pytest.mark.parametrize("row, number", [
+    ("Bill to | Inv.No: | 84151558", {"84151558"}), ("InvoiceNo.:SI2625371", {"SI2625371"}), ("TAX INVOICE", set()),
+    ("15, Industrial Estate, Pune 411019", set()), ("Date: | 19.09.2026 | Marigold", set()),
+    ("Delivery note: | DN519964", set()), ("GSTIN 27KXSHF7684E1Z4", set()), ("Your PO: | 4593000001", set()),
+])
+def test_what_can_be_an_invoice_number(row, number):
+    assert ids_on(row) == number
+
+
+def test_thousands_dot_from_a_bad_scan():
+    ln, sound = read_row("2 | Cable tie | 1.800 EA | 4.21 | 7,578.00", "", ".")
+    assert sound and ln.qty == 1800
 
 
 def _scan(old, new):

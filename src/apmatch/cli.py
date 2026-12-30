@@ -74,7 +74,7 @@ def main() -> None:
                        ("baseline", "let the model decide alone, for comparison")):
         c = sub.add_parser(name, help=text)
         c.add_argument("--model", default="qwen3:4b" if name == "second" else "qwen3:1.7b")
-        c.add_argument("--ids", type=_ids, default=_ids("501-800" if name == "baseline" else "1-860"))
+        c.add_argument("--ids", type=_ids, default=_ids("501-800" if name == "baseline" else "101-860"))
     sub.add_parser("evaluate", help="train the matcher, set the threshold, score the test invoices")
     y = sub.add_parser("replay", help="the same evaluation from recorded model answers, no model needed")
     y.add_argument("--folder", default="recorded")
