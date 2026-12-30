@@ -23,6 +23,6 @@ fi
 docker rm -f apmatch-llm >/dev/null 2>&1 || true
 docker run -d --name apmatch-llm -p 127.0.0.1:8080:8080 -v "$(cd "$dir" && pwd):/models:ro" \
   --entrypoint /usr/lib/ollama/llama-server ollama/ollama:0.40.26 \
-  --model "/models/$(basename "$file")" --host 0.0.0.0 --port 8080 -c 4096 -np 1 --reasoning-budget 0 >/dev/null
+  --model "/models/$(basename "$file")" --host 0.0.0.0 --port 8080 -c 4096 -np 1 --reasoning-budget 0 --reasoning-format none >/dev/null
 until curl -fs localhost:8080/health >/dev/null; do sleep 1; done
 echo "Ready. export LLM_BASE_URL=http://localhost:8080/v1"

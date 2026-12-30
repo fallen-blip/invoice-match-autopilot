@@ -16,7 +16,7 @@ LABELS = {"price_too_high": "Price too high", "billed_more_than_received": "Not 
 
 st.set_page_config(page_title="Invoice review", layout="wide")
 book = Ledger(os.environ.get("APMATCH_LEDGER", "ledger.db"))
-items = book.open_items()
+items = [dict(i) for i in book.open_items()]
 paid = book.db.execute("select count(*), coalesce(sum(cast(amount as real)), 0) from payments").fetchone()
 a, b, c = st.columns(3)
 a.metric("Paid automatically or released", paid[0], f"INR {paid[1]:,.0f}", delta_color="off")

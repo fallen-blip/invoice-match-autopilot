@@ -32,7 +32,9 @@ def write(r: dict, folder: str = "results") -> str:
               f"{th['value']:.3f}: {th['calibration_paid']} calibration invoices paid, "
               f"{th['calibration_wrong']} wrong, upper bound {th['upper_bound']:.2%}.", "",
               "| Threshold | Paid | Wrong | 95% upper bound |", "|---:|---:|---:|---:|"]
-    lines += [f"| {a:.3f} | {b} | {c} | {d:.2%} |" for a, b, c, d in th["steps"]]
+    changed = [s for i, s in enumerate(th["steps"]) if i == 0 or s[1:3] != th["steps"][i - 1][1:3]]
+    lines += [f"| {a:.3f} | {b} | {c} | {d:.2%} |" for a, b, c, d in changed]
+    lines += ["", "Steps where nothing changed are left out."]
     lines += ["", "## Reading", "", "| Reader | Invoices | Passed the page checks | Of those, every number right | "
               "Median seconds |", "|---|---:|---:|---:|---:|"]
     names = {"first_pdf": "First reader, PDFs", "first_scan": "First reader, scans",

@@ -2,8 +2,9 @@
 
 Fixed sequence testing: start at the strictest threshold and loosen it step by step. At each step, compute the exact
 (Clopper-Pearson) 95% upper bound for the share of wrong payments among the calibration invoices that would be paid.
-Stop at the first step whose bound is above the limit and keep the step before. Because the order is fixed before
-looking at the answers, testing many thresholds does not weaken the 95%.
+Stop at the first step whose bound is above the limit. Because the order is fixed before looking at the answers, testing
+many thresholds does not weaken the 95%, and every step passed on the way is allowed. Of those, take the strictest one
+that pays as many invoices as the loosest.
 
 The promise holds for invoices like the calibration ones. It says nothing about a kind of invoice never seen before.
 """
@@ -57,6 +58,7 @@ def choose(confidence: list[float], is_wrong: list[bool], start: float = GRID[0]
         steps.append((float(t), n, k, bound))
         if bound > limit:
             break
-        best = Choice(float(t), n, k, bound, [])
+        if n > best.paid:
+            best = Choice(float(t), n, k, bound, [])
     best.steps = steps
     return best
