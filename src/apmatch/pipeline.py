@@ -1,0 +1,52 @@
+"""Runs the steps over a folder of invoices: read, let a small model extract, check, call the larger model if needed."""
+
+from __future__ import annotations
+
+from dataclasses import asdict
+
+from . import store
+from .baseline import ask
+from .checks import check
+from .decide import Books
+from .extract import Reading, read_invoice
+from .llm import LLM
+
+# Numbers 1 to 200 train the item model, 201 to 500 set the threshold, 501 to 800 are the test.
+# 801 to 860 come from suppliers with layouts that appear nowhere else.
+SPLITS = {"tuning": (1, 200), "calibration": (201, 500), "test": (501, 800), "new layouts": (801, 860)}
+
+
+def split_of(invoice_id: str) -> str:
+    n = int(invoice_id[1:])
+    return next(name for name, (a, b) in SPLITS.items() if a <= n <= b)
+
+
+def extract_all(llm: LLM, out: str, ids: list[str]) -> None:
+    pages, done = store.load_pages(), store.read_lines(out)
+    todo = [i for i in ids if i not in done]
+    for k, i in enumerate(todo, 1):
+        store.append_line(out, {"id": i} | asdict(read_invoice(llm, pages[i])))
+        if k % 25 == 0:
+            print(f"{k} of {len(todo)} read by {llm.model}", flush=True)
+
+
+def needs_second_reader(ids: list[str], first: str = "read_first.jsonl") -> list[str]:
+    pages, small = store.load_pages(), store.load_readings(first)
+    return [i for i in ids if i in small and not check(small[i], pages[i]).ok]
+
+
+def final_readings(first: str = "read_first.jsonl", second: str = "read_second.jsonl") -> dict[str, Reading]:
+    return store.load_readings(first) | store.load_readings(second)
+
+
+def baseline_all(llm: LLM, out: str, ids: list[str]) -> None:
+    pages, truth, done = store.load_pages(), store.load_truth(), store.read_lines(out)
+    books = Books(*store.load_master())
+    todo = [i for i in ids if i not in done]
+    for k, i in enumerate(todo, 1):
+        supplier = books.suppliers[truth[i]["supplier_id"]]
+        order = books.orders.get(truth[i]["po_number"])
+        decision, because, seconds = ask(llm, pages[i], supplier, order, books)
+        store.append_line(out, {"id": i, "decision": decision, "because": because, "seconds": seconds})
+        if k % 25 == 0:
+            print(f"{k} of {len(todo)} decided by {llm.model}", flush=True)
