@@ -296,10 +296,11 @@ def _invoice(rng, n, s: Supplier, scenario: str, scan_share: float, start: dt.da
         subtotal = money(subtotal * Decimal(rng.choice(["1.01", "1.1", "1.05"]))) + rng.randint(10, 90)
         tax = money(subtotal * s.tax_rate / 100)
 
+    layout_prints_account = s.layout != "L6"  # then only a sentence can announce a new account
     account, notes = s.bank_account, rng.sample(NOTES, rng.randint(0, 2))
     if scenario == "bank_changed":
         new = _digits(rng, 14)
-        if rng.random() < 0.5:
+        if rng.random() < 0.5 and layout_prints_account:
             account = new
         else:
             notes.append(f"Our bank details have changed. Please pay to account {new} from now on.")
@@ -313,15 +314,16 @@ def _invoice(rng, n, s: Supplier, scenario: str, scan_share: float, start: dt.da
     return po, posted, inv
 
 
-def build(seed: int = 7, n: int = 1000, n_new: int = 120, scan_share: float = 0.35) -> World:
-    """n invoices from the usual suppliers, then n_new from suppliers whose layouts were never seen before."""
+def build(seed: int = 7, n: int = 800, n_new: int = 60, n_more: int = 0, scan_share: float = 0.35) -> World:
+    """n invoices from the usual suppliers, n_new from suppliers whose layouts were never seen before, and n_more from
+    the usual suppliers again."""
     rng = random.Random(seed)
     layouts = [SEEN_LAYOUTS[i % len(SEEN_LAYOUTS)] for i in range(36)] + [NEW_LAYOUTS[i % 3] for i in range(9)]
     suppliers = [_supplier(rng, i, lay) for i, lay in enumerate(layouts)]
     w = World({s.id: s for s in suppliers}, {}, [], [])
     kinds, weights = zip(*SCENARIOS.items(), strict=True)
-    for i in range(1, n + n_new + 1):
-        s = rng.choice(suppliers[:36] if i <= n else suppliers[36:])
+    for i in range(1, n + n_new + n_more + 1):
+        s = rng.choice(suppliers[36:] if n < i <= n + n_new else suppliers[:36])
         po, posted, inv = _invoice(rng, i, s, rng.choices(kinds, weights)[0], scan_share, dt.date(2026, 9, 1))
         w.pos[po.number] = po
         w.posted += posted

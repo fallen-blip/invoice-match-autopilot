@@ -60,3 +60,9 @@ def test_account_numbers():
     text = ("Bank account: 3492 0868 2889 09\npay to account 70842939784695 now\n"
             "Order 4523000011 GSTIN 12GCKAA5319C1Z7\n1,23,45,678.00 | 153,870.25")
     assert account_numbers(text) == {"34920868288909", "70842939784695"}
+
+
+def test_account_numbers_glued_to_other_text_by_ocr():
+    assert account_numbers("Pleasepay to account87408090649416from now on.") == {"87408090649416"}
+    assert account_numbers("Bankaccount:3557844162571O") == {"35578441625710"}
+    assert account_numbers("GSTIN27KXSHF7684E1Z4 | INV-26-29706 | DN519964 | 1,23,45,678.00") == set()

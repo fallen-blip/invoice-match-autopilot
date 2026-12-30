@@ -71,9 +71,14 @@ def same_number(a: str, b: str) -> bool:
 
 
 def account_numbers(text: str) -> set[str]:
-    """Everything on the page that looks like a bank account: 12 to 18 digits, maybe in groups of four."""
-    grouped, plain = r"\d{4}(?: ?\d{4}){2,3}(?: ?\d{1,3})?(?!\w|[.,]\d)", r"\d{12,18}(?!\w)"
-    found = re.findall(rf"(?<![\w.,])(?:{grouped}|{plain})", text)
+    """Everything on the page that looks like a bank account: 12 to 18 digits, maybe in groups of four.
+
+    It may touch other text, because OCR drops spaces ("Pleasepay to account35578441625710from now on"), and one or two
+    digits may have turned into letters. Missing an account is expensive, a false alarm costs a look by a person."""
+    found = re.findall(r"(?<![\d.,])\d{4}(?: ?\d{4}){2,3}(?: ?\d{1,3})?(?![\dOQDIlSB]|[.,]\d)", text)
+    for run in re.findall(r"[0-9OQDIlSB]{12,18}", text):
+        if len(re.sub(r"\D", "", run)) >= len(run) - 2:
+            found.append(run.translate(str.maketrans("OQDIlSB", "0001158")))
     return {re.sub(r"\D", "", f) for f in found}
 
 

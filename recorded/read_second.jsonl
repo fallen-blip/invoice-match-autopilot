@@ -1,0 +1,154 @@
+{"id": "I00103", "invoice_no": "84151558", "po_no": "4501000103", "items": [10, 12, 14, 16], "totals": [18, 19, 20], "model": "qwen3:4b", "seconds": 23.953007307000007, "tokens": 53, "error": ""}
+{"id": "I00109", "invoice_no": "72316148", "po_no": "4597000109", "items": [9, 11, 13, 15, 17, 19], "totals": [21, 22, 23], "model": "qwen3:4b", "seconds": 18.441205246999743, "tokens": 58, "error": ""}
+{"id": "I00127", "invoice_no": "INV-26-78401", "po_no": "4523000127", "items": [9, 10, 11, 12, 13], "totals": [14, 15, 16], "model": "qwen3:4b", "seconds": 17.37703325899929, "tokens": 57, "error": ""}
+{"id": "I00128", "invoice_no": "54865735", "po_no": "4555000128", "items": [9, 10, 11], "totals": [12, 13, 14], "model": "qwen3:4b", "seconds": 14.742124768999929, "tokens": 49, "error": ""}
+{"id": "I00130", "invoice_no": "CO/26/5469", "po_no": "4571000130", "items": [9, 10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 13.493870850999883, "tokens": 47, "error": ""}
+{"id": "I00131", "invoice_no": "77988193", "po_no": "4598000131", "items": [10, 11], "totals": [12, 13, 14], "model": "qwen3:4b", "seconds": 14.382497611999497, "tokens": 47, "error": ""}
+{"id": "I00135", "invoice_no": "96703925", "po_no": "4595000135", "items": [10, 12, 14, 16], "totals": [16, 17, 18], "model": "qwen3:4b", "seconds": 15.913007926001228, "tokens": 53, "error": ""}
+{"id": "I00137", "invoice_no": "21864773", "po_no": "4522000137", "items": [10, 12, 14, 16], "totals": [16, 17, 18], "model": "qwen3:4b", "seconds": 14.952471003000028, "tokens": 53, "error": ""}
+{"id": "I00138", "invoice_no": "SI2624371", "po_no": "4548000138", "items": [9, 10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 13.867446967999058, "tokens": 46, "error": ""}
+{"id": "I00141", "invoice_no": "75742549", "po_no": "4577000141", "items": [9, 10, 11, 12], "totals": [13, 14, 15], "model": "qwen3:4b", "seconds": 16.83756182199977, "tokens": 52, "error": ""}
+{"id": "I00142", "invoice_no": "SI2635207", "po_no": "4557000142", "items": [9, 10, 11, 12, 13, 14], "totals": [15, 16, 17], "model": "qwen3:4b", "seconds": 18.78143406900017, "tokens": 58, "error": ""}
+{"id": "I00146", "invoice_no": "94992213", "po_no": "4552000146", "items": [10, 11], "totals": [12, 13, 14], "model": "qwen3:4b", "seconds": 13.463637668000956, "tokens": 47, "error": ""}
+{"id": "I00158", "invoice_no": "55151119", "po_no": "4535000158", "items": [9, 10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 14.842357892999644, "tokens": 46, "error": ""}
+{"id": "I00159", "invoice_no": "56809289", "po_no": "4515000159", "items": [9, 10, 11], "totals": [13, 14, 15], "model": "qwen3:4b", "seconds": 13.722953005000818, "tokens": 49, "error": ""}
+{"id": "I00163", "invoice_no": "MO/26/2769", "po_no": "4540000163", "items": [9, 11, 13, 15], "totals": [17, 18, 19], "model": "qwen3:4b", "seconds": 16.5712586009995, "tokens": 53, "error": ""}
+{"id": "I00165", "invoice_no": "33929792", "po_no": "4554000165", "items": [10, 12, 14, 16, 18], "totals": [20, 21, 22], "model": "qwen3:4b", "seconds": 19.009306500000093, "tokens": 56, "error": ""}
+{"id": "I00170", "invoice_no": "10186037", "po_no": "4507000170", "items": [10, 12, 14, 15], "totals": [16, 17, 18], "model": "qwen3:4b", "seconds": 15.045284821999303, "tokens": 53, "error": ""}
+{"id": "I00171", "invoice_no": "FA/26/4606", "po_no": "4532000171", "items": [9, 10, 11, 12, 13], "totals": [14, 15, 16], "model": "qwen3:4b", "seconds": 20.183048626999152, "tokens": 56, "error": ""}
+{"id": "I00185", "invoice_no": "95805601", "po_no": "4534000185", "items": [10, 12, 14], "totals": [16, 17, 18], "model": "qwen3:4b", "seconds": 14.695592677000604, "tokens": 50, "error": ""}
+{"id": "I00202", "invoice_no": "KA/26/0907", "po_no": "4588000202", "items": [9, 10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 13.01757160499983, "tokens": 47, "error": ""}
+{"id": "I00208", "invoice_no": "89074144", "po_no": "4501000208", "items": [9, 11, 13, 15], "totals": [17, 18, 19], "model": "qwen3:4b", "seconds": 13.88424252600089, "tokens": 52, "error": ""}
+{"id": "I00232", "invoice_no": "39564309", "po_no": "4547000232", "items": [9, 10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 14.389913694001734, "tokens": 46, "error": ""}
+{"id": "I00235", "invoice_no": "12040938", "po_no": "4510000235", "items": [9, 10, 11, 12, 13], "totals": [14, 15, 16], "model": "qwen3:4b", "seconds": 20.130454443999042, "tokens": 55, "error": ""}
+{"id": "I00244", "invoice_no": "ZE/26/1502", "po_no": "4589000244", "items": [9, 10, 11, 12, 13], "totals": [14, 15, 16], "model": "qwen3:4b", "seconds": 19.321228884000448, "tokens": 56, "error": ""}
+{"id": "I00245", "invoice_no": "59869444", "po_no": "4594000245", "items": [10, 12, 14], "totals": [15, 16, 17], "model": "qwen3:4b", "seconds": 15.136999890999505, "tokens": 50, "error": ""}
+{"id": "I00247", "invoice_no": "INV-26-02416", "po_no": "4550000247", "items": [9], "totals": [10, 11, 12], "model": "qwen3:4b", "seconds": 12.641927851000219, "tokens": 45, "error": ""}
+{"id": "I00249", "invoice_no": "63570369", "po_no": "4505000249", "items": [9, 10, 11, 12], "totals": [10, 11, 12], "model": "qwen3:4b", "seconds": 12.605002786000114, "tokens": 52, "error": ""}
+{"id": "I00255", "invoice_no": "SI2638837", "po_no": "4554000255", "items": [9, 10, 11, 12], "totals": [13, 14, 15], "model": "qwen3:4b", "seconds": 17.08578414800104, "tokens": 52, "error": ""}
+{"id": "I00280", "invoice_no": "INV-26-86191", "po_no": "4556000280", "items": [10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 12.657751908000137, "tokens": 46, "error": ""}
+{"id": "I00296", "invoice_no": "S12675926", "po_no": "4582000296", "items": [9, 10, 11, 12], "totals": [13, 14, 15], "model": "qwen3:4b", "seconds": 17.358376468000642, "tokens": 53, "error": ""}
+{"id": "I00304", "invoice_no": "95455448", "po_no": "4578000304", "items": [9, 10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 13.010195202999967, "tokens": 46, "error": ""}
+{"id": "I00327", "invoice_no": "90296497", "po_no": "4512000327", "items": [9, 10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 12.852017130000604, "tokens": 46, "error": ""}
+{"id": "I00338", "invoice_no": "INV-26-26702", "po_no": "4526000338", "items": [9, 11, 13, 15, 17, 19], "totals": [21, 22, 23], "model": "qwen3:4b", "seconds": 20.391701319000276, "tokens": 60, "error": ""}
+{"id": "I00339", "invoice_no": "SU/26/6777", "po_no": "4507000339", "items": [10, 12, 14, 16, 18, 20], "totals": [21, 22, 23], "model": "qwen3:4b", "seconds": 21.11160958599976, "tokens": 60, "error": ""}
+{"id": "I00345", "invoice_no": "60077200", "po_no": "4579000345", "items": [9, 10, 11, 12, 13], "totals": [14, 15, 16], "model": "qwen3:4b", "seconds": 19.023200953000924, "tokens": 55, "error": ""}
+{"id": "I00349", "invoice_no": "28652910", "po_no": "4581000349", "items": [9, 11, 13, 15, 17], "totals": [19, 20, 21], "model": "qwen3:4b", "seconds": 17.251280689999476, "tokens": 55, "error": ""}
+{"id": "I00352", "invoice_no": "41147182", "po_no": "4581000352", "items": [9, 11], "totals": [13, 14, 15], "model": "qwen3:4b", "seconds": 12.513579815000412, "tokens": 46, "error": ""}
+{"id": "I00353", "invoice_no": "SI2694590", "po_no": "4549000353", "items": [10, 12, 14, 16], "totals": [18, 19, 20], "model": "qwen3:4b", "seconds": 16.96430493799926, "tokens": 53, "error": ""}
+{"id": "I00358", "invoice_no": "INV-26-36328", "po_no": "4522000358", "items": [9, 10, 11, 12], "totals": [13, 14, 15], "model": "qwen3:4b", "seconds": 18.089967751000586, "tokens": 54, "error": ""}
+{"id": "I00365", "invoice_no": "13908584", "po_no": "4573000365", "items": [10, 12, 14, 16], "totals": [17, 18, 19], "model": "qwen3:4b", "seconds": 15.294992798000749, "tokens": 53, "error": ""}
+{"id": "I00368", "invoice_no": "SI2665811", "po_no": "4502000368", "items": [9], "totals": [10, 11, 12], "model": "qwen3:4b", "seconds": 14.216209115998936, "tokens": 43, "error": ""}
+{"id": "I00374", "invoice_no": "PA/26/8565", "po_no": "4514000374", "items": [9, 10, 11], "totals": [12, 13, 14], "model": "qwen3:4b", "seconds": 17.94173812599911, "tokens": 50, "error": ""}
+{"id": "I00384", "invoice_no": "46713170", "po_no": "4593000384", "items": [9, 10, 11, 12, 13], "totals": [14, 15, 16], "model": "qwen3:4b", "seconds": 16.674190310000995, "tokens": 55, "error": ""}
+{"id": "I00393", "invoice_no": "57843098", "po_no": "4508000393", "items": [10, 12, 14, 16], "totals": [18, 19, 20], "model": "qwen3:4b", "seconds": 15.992147062001095, "tokens": 53, "error": ""}
+{"id": "I00394", "invoice_no": "44677996", "po_no": "4568000394", "items": [10, 12, 14, 16, 18], "totals": [20, 21, 22], "model": "qwen3:4b", "seconds": 17.577339022998785, "tokens": 56, "error": ""}
+{"id": "I00408", "invoice_no": "30949642", "po_no": "4510000408", "items": [10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 11.27387891699982, "tokens": 44, "error": ""}
+{"id": "I00409", "invoice_no": "86495349", "po_no": "4536000409", "items": [9, 10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 12.43479634600044, "tokens": 46, "error": ""}
+{"id": "I00426", "invoice_no": "51096539", "po_no": "4508000426", "items": [10, 11, 12], "totals": [13, 14, 15], "model": "qwen3:4b", "seconds": 14.095142880998537, "tokens": 50, "error": ""}
+{"id": "I00429", "invoice_no": "28415904", "po_no": "4568000429", "items": [10, 12, 14, 16], "totals": [18, 19, 20], "model": "qwen3:4b", "seconds": 16.532069984999907, "tokens": 53, "error": ""}
+{"id": "I00434", "invoice_no": "LA/26/7341", "po_no": "4572000434", "items": [9, 10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 14.309015397999246, "tokens": 47, "error": ""}
+{"id": "I00448", "invoice_no": "INV-26-72565", "po_no": "4574000448", "items": [9, 10, 11, 12], "totals": [13, 14, 15], "model": "qwen3:4b", "seconds": 16.59992186999989, "tokens": 54, "error": ""}
+{"id": "I00474", "invoice_no": "QU/26/7102", "po_no": "4523000474", "items": [9, 10, 11, 12, 13], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 16.554741946998547, "tokens": 56, "error": ""}
+{"id": "I00477", "invoice_no": "32878210", "po_no": "4511000477", "items": [9, 11, 13], "totals": [15, 16, 17], "model": "qwen3:4b", "seconds": 14.479724183000144, "tokens": 49, "error": ""}
+{"id": "I00481", "invoice_no": "INV-26-58764", "po_no": "4572000481", "items": [9], "totals": [10, 11, 12], "model": "qwen3:4b", "seconds": 12.048251554999297, "tokens": 45, "error": ""}
+{"id": "I00498", "invoice_no": "INV-26-85875", "po_no": "", "items": [9, 10, 11, 12], "totals": [13, 14, 15], "model": "qwen3:4b", "seconds": 13.237949929000024, "tokens": 43, "error": ""}
+{"id": "I00500", "invoice_no": "58046668", "po_no": "4514000500", "items": [9, 10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 13.718579018001037, "tokens": 46, "error": ""}
+{"id": "I00509", "invoice_no": "74411913", "po_no": "4552000509", "items": [10, 12, 14, 16], "totals": [16, 17, 18], "model": "qwen3:4b", "seconds": 15.090460174000327, "tokens": 53, "error": ""}
+{"id": "I00517", "invoice_no": "12465575", "po_no": "4501000517", "items": [9, 10, 11, 12, 13], "totals": [14, 15, 16], "model": "qwen3:4b", "seconds": 17.539801998000257, "tokens": 55, "error": ""}
+{"id": "I00525", "invoice_no": "91551607", "po_no": "4528000525", "items": [10, 11], "totals": [12, 13, 14], "model": "qwen3:4b", "seconds": 11.29290808299993, "tokens": 47, "error": ""}
+{"id": "I00527", "invoice_no": "BA/26/5386", "po_no": "4586000527", "items": [9, 10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 13.491917288998593, "tokens": 47, "error": ""}
+{"id": "I00528", "invoice_no": "31678461", "po_no": "4515000528", "items": [9], "totals": [10, 11, 12], "model": "qwen3:4b", "seconds": 12.31884243499917, "tokens": 43, "error": ""}
+{"id": "I00531", "invoice_no": "INV-26-02125", "po_no": "4569000531", "items": [9, 10, 11, 12, 13, 14, 15, 16, 17], "totals": [15, 16, 17], "model": "qwen3:4b", "seconds": 21.257753429999866, "tokens": 69, "error": ""}
+{"id": "I00534", "invoice_no": "INV-26-55453", "po_no": "4555000534", "items": [9, 10, 11, 12], "totals": [13, 14, 15], "model": "qwen3:4b", "seconds": 17.567720810000537, "tokens": 54, "error": ""}
+{"id": "I00535", "invoice_no": "SA/26/5198", "po_no": "4570000535", "items": [10, 12, 14, 16, 18, 20], "totals": [22, 23, 24], "model": "qwen3:4b", "seconds": 20.927984345000368, "tokens": 60, "error": ""}
+{"id": "I00536", "invoice_no": "SI2687650", "po_no": "4583000536", "items": [10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 12.047243623999748, "tokens": 44, "error": ""}
+{"id": "I00540", "invoice_no": "86576051", "po_no": "4505000540", "items": [9, 10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 14.823408000998825, "tokens": 46, "error": ""}
+{"id": "I00545", "invoice_no": "14586753", "po_no": "4574000545", "items": [9, 10, 11], "totals": [12, 13, 14], "model": "qwen3:4b", "seconds": 14.763484531000358, "tokens": 49, "error": ""}
+{"id": "I00546", "invoice_no": "S12626997", "po_no": "4565000546", "items": [9, 10, 11, 12], "totals": [13, 14, 15], "model": "qwen3:4b", "seconds": 15.665455808999468, "tokens": 53, "error": ""}
+{"id": "I00563", "invoice_no": "28618593", "po_no": "4540000563", "items": [9, 11, 13], "totals": [15, 16, 17], "model": "qwen3:4b", "seconds": 14.578396228000202, "tokens": 49, "error": ""}
+{"id": "I00565", "invoice_no": "RE/26/4677", "po_no": "4518000565", "items": [9, 11], "totals": [13, 14, 15], "model": "qwen3:4b", "seconds": 12.595552708000469, "tokens": 47, "error": ""}
+{"id": "I00566", "invoice_no": "74361102", "po_no": "", "items": [9, 11, 13, 16], "totals": [17, 18, 19], "model": "qwen3:4b", "seconds": 13.26052012999935, "tokens": 41, "error": ""}
+{"id": "I00571", "invoice_no": "49297001", "po_no": "4554000571", "items": [9, 10, 11, 12], "totals": [10, 11, 12], "model": "qwen3:4b", "seconds": 13.596693117999166, "tokens": 52, "error": ""}
+{"id": "I00575", "invoice_no": "88564572", "po_no": "4575000575", "items": [9, 11], "totals": [13, 14, 15], "model": "qwen3:4b", "seconds": 12.633087432999673, "tokens": 46, "error": ""}
+{"id": "I00578", "invoice_no": "96771512", "po_no": "4534000578", "items": [9, 10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 13.741115201000866, "tokens": 46, "error": ""}
+{"id": "I00590", "invoice_no": "SI2634050", "po_no": "4575000590", "items": [10, 12, 14], "totals": [14, 15, 16], "model": "qwen3:4b", "seconds": 13.841659652998715, "tokens": 50, "error": ""}
+{"id": "I00591", "invoice_no": "66154677", "po_no": "4509000591", "items": [9, 11, 13, 15, 17, 19], "totals": [21, 22, 23], "model": "qwen3:4b", "seconds": 20.094518916999732, "tokens": 58, "error": ""}
+{"id": "I00594", "invoice_no": "79079922", "po_no": "4560000594", "items": [9, 10, 11, 12, 13], "totals": [14, 15, 16], "model": "qwen3:4b", "seconds": 18.906839732999288, "tokens": 55, "error": ""}
+{"id": "I00600", "invoice_no": "AL/26/6384", "po_no": "4552000600", "items": [9, 10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 13.606576280999434, "tokens": 47, "error": ""}
+{"id": "I00603", "invoice_no": "31554822", "po_no": "4585000603", "items": [10, 11, 12, 13], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 14.681741614000202, "tokens": 53, "error": ""}
+{"id": "I00615", "invoice_no": "SI2672430", "po_no": "4561000615", "items": [10, 11, 12], "totals": [13, 14, 15], "model": "qwen3:4b", "seconds": 16.252653458001078, "tokens": 50, "error": ""}
+{"id": "I00616", "invoice_no": "SI2639443", "po_no": "4518000616", "items": [9, 10, 11, 12, 13], "totals": [14, 15, 16], "model": "qwen3:4b", "seconds": 18.876596621999852, "tokens": 55, "error": ""}
+{"id": "I00617", "invoice_no": "37597525", "po_no": "4542000617", "items": [9], "totals": [10, 11, 12], "model": "qwen3:4b", "seconds": 12.381876716000988, "tokens": 43, "error": ""}
+{"id": "I00623", "invoice_no": "INV-26-90699", "po_no": "4548000623", "items": [10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 11.760319024000637, "tokens": 46, "error": ""}
+{"id": "I00633", "invoice_no": "84432983", "po_no": "4527000633", "items": [10, 11, 12], "totals": [13, 14, 15], "model": "qwen3:4b", "seconds": 14.824430826000025, "tokens": 50, "error": ""}
+{"id": "I00640", "invoice_no": "32917710", "po_no": "4558000640", "items": [9, 10, 11, 12, 13], "totals": [14, 15, 16], "model": "qwen3:4b", "seconds": 17.172846977999143, "tokens": 55, "error": ""}
+{"id": "I00648", "invoice_no": "CO/26/2295", "po_no": "4512000648", "items": [9, 10, 11], "totals": [12, 13, 14], "model": "qwen3:4b", "seconds": 15.126987470999666, "tokens": 50, "error": ""}
+{"id": "I00658", "invoice_no": "42294207", "po_no": "4529000658", "items": [10, 11, 12], "totals": [12, 13, 14], "model": "qwen3:4b", "seconds": 15.927744766000615, "tokens": 50, "error": ""}
+{"id": "I00664", "invoice_no": "SI2661950", "po_no": "4578000664", "items": [10, 12, 14, 16], "totals": [16, 17, 18], "model": "qwen3:4b", "seconds": 14.138145461000022, "tokens": 53, "error": ""}
+{"id": "I00686", "invoice_no": "CO/26/8392", "po_no": "4539000686", "items": [9, 10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 13.048026119999122, "tokens": 47, "error": ""}
+{"id": "I00688", "invoice_no": "89325983", "po_no": "4514000688", "items": [9, 10, 11], "totals": [12, 13, 14], "model": "qwen3:4b", "seconds": 15.01040789400031, "tokens": 49, "error": ""}
+{"id": "I00692", "invoice_no": "INV-26-38978", "po_no": "4563000692", "items": [10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 12.490826700999605, "tokens": 46, "error": ""}
+{"id": "I00699", "invoice_no": "INV-26-89313", "po_no": "4537000699", "items": [9, 10, 11], "totals": [12, 13, 14], "model": "qwen3:4b", "seconds": 15.207419243000913, "tokens": 51, "error": ""}
+{"id": "I00706", "invoice_no": "69169495", "po_no": "4565000706", "items": [10, 12, 14], "totals": [16, 17, 18], "model": "qwen3:4b", "seconds": 13.990803705999497, "tokens": 50, "error": ""}
+{"id": "I00711", "invoice_no": "25990996", "po_no": "4565000711", "items": [10, 12, 14, 15], "totals": [16, 17, 18], "model": "qwen3:4b", "seconds": 14.958062813000652, "tokens": 53, "error": ""}
+{"id": "I00713", "invoice_no": "67519807", "po_no": "4548000713", "items": [10, 11, 12], "totals": [12, 13, 14], "model": "qwen3:4b", "seconds": 13.408115150001322, "tokens": 50, "error": ""}
+{"id": "I00714", "invoice_no": "12490722", "po_no": "4542000714", "items": [10, 11, 12], "totals": [13, 14, 15], "model": "qwen3:4b", "seconds": 14.998759068999789, "tokens": 50, "error": ""}
+{"id": "I00717", "invoice_no": "19215778", "po_no": "4545000717", "items": [9, 10, 11], "totals": [12, 13, 14], "model": "qwen3:4b", "seconds": 13.438898936999976, "tokens": 49, "error": ""}
+{"id": "I00719", "invoice_no": "FA/26/4902", "po_no": "4589000719", "items": [9, 10, 11, 12, 13], "totals": [14, 15, 16], "model": "qwen3:4b", "seconds": 17.106469252999887, "tokens": 56, "error": ""}
+{"id": "I00720", "invoice_no": "INV-26-72003", "po_no": "4564000720", "items": [9, 10, 11, 12, 13], "totals": [14, 15, 16], "model": "qwen3:4b", "seconds": 17.07693451999876, "tokens": 57, "error": ""}
+{"id": "I00732", "invoice_no": "45729994", "po_no": "4571000732", "items": [10, 11], "totals": [12, 13, 14], "model": "qwen3:4b", "seconds": 14.306825514000593, "tokens": 47, "error": ""}
+{"id": "I00733", "invoice_no": "SI2630292", "po_no": "", "items": [9, 11, 13, 15, 17], "totals": [19, 20, 21], "model": "qwen3:4b", "seconds": 15.316497267998784, "tokens": 44, "error": ""}
+{"id": "I00743", "invoice_no": "BA/26/2015", "po_no": "4540000743", "items": [9, 10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 14.665234394999061, "tokens": 47, "error": ""}
+{"id": "I00748", "invoice_no": "SI2691669", "po_no": "4598000748", "items": [9, 10, 11, 12], "totals": [13, 14, 15], "model": "qwen3:4b", "seconds": 15.957260920000408, "tokens": 52, "error": ""}
+{"id": "I00756", "invoice_no": "24563525", "po_no": "4531000756", "items": [9], "totals": [10, 11, 12], "model": "qwen3:4b", "seconds": 11.248082018999412, "tokens": 43, "error": ""}
+{"id": "I00757", "invoice_no": "INV-26-55625", "po_no": "4513000757", "items": [9, 10, 11, 12], "totals": [10, 11, 12], "model": "qwen3:4b", "seconds": 15.093997269999818, "tokens": 54, "error": ""}
+{"id": "I00762", "invoice_no": "27906241", "po_no": "4599000762", "items": [9, 10, 11], "totals": [12, 13, 14], "model": "qwen3:4b", "seconds": 15.72355681999943, "tokens": 49, "error": ""}
+{"id": "I00763", "invoice_no": "OR/26/7553", "po_no": "4555000763", "items": [10, 12, 14, 16, 18, 20], "totals": [22, 23, 24], "model": "qwen3:4b", "seconds": 19.736313968000104, "tokens": 60, "error": ""}
+{"id": "I00766", "invoice_no": "95257505", "po_no": "4533000766", "items": [9, 10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 11.688192638001055, "tokens": 46, "error": ""}
+{"id": "I00767", "invoice_no": "INV-26-93263", "po_no": "4523000767", "items": [9, 10, 11, 12, 13], "totals": [14, 15, 16], "model": "qwen3:4b", "seconds": 17.37280521499997, "tokens": 57, "error": ""}
+{"id": "I00769", "invoice_no": "INV-26-09147", "po_no": "4563000769", "items": [9, 10, 11, 12, 13, 14, 15], "totals": [16, 17, 18], "model": "qwen3:4b", "seconds": 23.219584713000586, "tokens": 63, "error": ""}
+{"id": "I00772", "invoice_no": "INV-26-93990", "po_no": "4595000772", "items": [9, 10, 11], "totals": [12, 13, 14], "model": "qwen3:4b", "seconds": 18.34092752200013, "tokens": 51, "error": ""}
+{"id": "I00790", "invoice_no": "90819959", "po_no": "4503000790", "items": [9, 10, 11, 12], "totals": [13, 14, 15], "model": "qwen3:4b", "seconds": 18.357375565999973, "tokens": 52, "error": ""}
+{"id": "I00801", "invoice_no": "ON/26/3311", "po_no": "4575000801", "items": [9], "totals": [10, 11, 12], "model": "qwen3:4b", "seconds": 13.373669774000518, "tokens": 44, "error": ""}
+{"id": "I00802", "invoice_no": "50074041", "po_no": "4502000802", "items": [9, 10, 11, 12], "totals": [13, 14, 15], "model": "qwen3:4b", "seconds": 16.882820565000657, "tokens": 52, "error": ""}
+{"id": "I00803", "invoice_no": "ON/26/7058", "po_no": "4572000803", "items": [9, 10, 11, 12], "totals": [13, 14, 15], "model": "qwen3:4b", "seconds": 16.45204624500002, "tokens": 53, "error": ""}
+{"id": "I00804", "invoice_no": "57768631", "po_no": "4556000804", "items": [9, 10, 11], "totals": [12, 13, 14], "model": "qwen3:4b", "seconds": 15.274068628999885, "tokens": 49, "error": ""}
+{"id": "I00806", "invoice_no": "INV-26-05368", "po_no": "4538000806", "items": [10, 11, 12, 13, 14], "totals": [15, 16, 17], "model": "qwen3:4b", "seconds": 19.31858413000009, "tokens": 58, "error": ""}
+{"id": "I00807", "invoice_no": "SI2649456", "po_no": "4560000807", "items": [9], "totals": [10, 11, 12], "model": "qwen3:4b", "seconds": 12.475535348999983, "tokens": 43, "error": ""}
+{"id": "I00808", "invoice_no": "SI2652860", "po_no": "4566000808", "items": [9, 10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 13.884204838999722, "tokens": 46, "error": ""}
+{"id": "I00809", "invoice_no": "INV-26-06501", "po_no": "", "items": [9, 10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 11.953469437999956, "tokens": 37, "error": ""}
+{"id": "I00810", "invoice_no": "10638968", "po_no": "4585000810", "items": [9, 10, 11], "totals": [12, 13, 14], "model": "qwen3:4b", "seconds": 16.732829491998928, "tokens": 49, "error": ""}
+{"id": "I00812", "invoice_no": "SI2664755", "po_no": "4549000812", "items": [9, 10, 11], "totals": [12, 13, 14], "model": "qwen3:4b", "seconds": 15.652970309000011, "tokens": 49, "error": ""}
+{"id": "I00813", "invoice_no": "ON/26/7923", "po_no": "4543000813", "items": [9, 10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 14.88285214499956, "tokens": 47, "error": ""}
+{"id": "I00815", "invoice_no": "56361404", "po_no": "", "items": [9, 10, 11, 12, 13], "totals": [14, 15, 16], "model": "qwen3:4b", "seconds": 16.791069984999922, "tokens": 44, "error": ""}
+{"id": "I00817", "invoice_no": "INV-26-99495", "po_no": "4519000817", "items": [9, 10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 15.750299119999909, "tokens": 48, "error": ""}
+{"id": "I00819", "invoice_no": "33469128", "po_no": "4510000819", "items": [9, 10, 11, 12, 13], "totals": [14, 15, 16], "model": "qwen3:4b", "seconds": 20.730875395998737, "tokens": 55, "error": ""}
+{"id": "I00820", "invoice_no": "28277329", "po_no": "4540000820", "items": [9, 10, 11, 12, 13], "totals": [14, 15, 16], "model": "qwen3:4b", "seconds": 20.98026812200078, "tokens": 55, "error": ""}
+{"id": "I00822", "invoice_no": "SI2652206", "po_no": "4574000822", "items": [10, 11, 12, 13, 14, 15, 16], "totals": [17, 18, 19], "model": "qwen3:4b", "seconds": 22.746916865999083, "tokens": 62, "error": ""}
+{"id": "I00823", "invoice_no": "SI2662531", "po_no": "4505000823", "items": [9, 10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 14.800969355001143, "tokens": 46, "error": ""}
+{"id": "I00824", "invoice_no": "INV-26-07471", "po_no": "", "items": [9, 10, 11], "totals": [12, 13, 14], "model": "qwen3:4b", "seconds": 12.78399077100039, "tokens": 40, "error": ""}
+{"id": "I00825", "invoice_no": "21150877", "po_no": "4560000825", "items": [9], "totals": [10, 11, 12], "model": "qwen3:4b", "seconds": 13.755162346998986, "tokens": 43, "error": ""}
+{"id": "I00826", "invoice_no": "INV-26-92450", "po_no": "4524000826", "items": [9, 10, 11], "totals": [12, 13, 14], "model": "qwen3:4b", "seconds": 16.367474083999696, "tokens": 51, "error": ""}
+{"id": "I00827", "invoice_no": "59639319", "po_no": "4539000827", "items": [9], "totals": [10, 11, 12], "model": "qwen3:4b", "seconds": 13.009790075000637, "tokens": 43, "error": ""}
+{"id": "I00829", "invoice_no": "TE/26/4255", "po_no": "4595000829", "items": [9], "totals": [10, 11, 12], "model": "qwen3:4b", "seconds": 14.195333563000531, "tokens": 44, "error": ""}
+{"id": "I00831", "invoice_no": "INV-26-02255", "po_no": "4539000831", "items": [10, 11, 12, 13, 14, 15], "totals": [16, 17, 18], "model": "qwen3:4b", "seconds": 23.516661857000145, "tokens": 61, "error": ""}
+{"id": "I00832", "invoice_no": "96632922", "po_no": "4588000832", "items": [10, 11, 12, 13], "totals": [14, 15, 16], "model": "qwen3:4b", "seconds": 17.148546606998934, "tokens": 53, "error": ""}
+{"id": "I00834", "invoice_no": "PI/26/7354", "po_no": "4543000834", "items": [10, 11, 12], "totals": [13, 14, 15], "model": "qwen3:4b", "seconds": 13.145965727999283, "tokens": 51, "error": ""}
+{"id": "I00835", "invoice_no": "29777986", "po_no": "4514000835", "items": [9, 10, 11], "totals": [12, 13, 14], "model": "qwen3:4b", "seconds": 11.280974608000179, "tokens": 49, "error": ""}
+{"id": "I00837", "invoice_no": "SI2625729", "po_no": "4594000837", "items": [9, 10, 11, 12], "totals": [13, 14, 15], "model": "qwen3:4b", "seconds": 18.114753128000302, "tokens": 52, "error": ""}
+{"id": "I00838", "invoice_no": "INV-26-14830", "po_no": "4584000838", "items": [10, 11, 12, 13, 14, 15], "totals": [16, 17, 18], "model": "qwen3:4b", "seconds": 19.510688615999243, "tokens": 61, "error": ""}
+{"id": "I00843", "invoice_no": "INV-26-25639", "po_no": "4592000843", "items": [9, 10, 11], "totals": [12, 13, 14], "model": "qwen3:4b", "seconds": 15.08695176999936, "tokens": 51, "error": ""}
+{"id": "I00847", "invoice_no": "INV2699542", "po_no": "4551000847", "items": [9], "totals": [10, 11, 12], "model": "qwen3:4b", "seconds": 11.663887137001439, "tokens": 43, "error": ""}
+{"id": "I00848", "invoice_no": "TE/26/2971", "po_no": "4558000848", "items": [9, 10, 11, 12], "totals": [13, 14, 15], "model": "qwen3:4b", "seconds": 17.413794375999714, "tokens": 53, "error": ""}
+{"id": "I00849", "invoice_no": "23004954", "po_no": "4531000849", "items": [9, 10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 13.597144168999876, "tokens": 46, "error": ""}
+{"id": "I00850", "invoice_no": "SI2681538", "po_no": "4532000850", "items": [9], "totals": [10, 11, 12], "model": "qwen3:4b", "seconds": 12.980431510999551, "tokens": 43, "error": ""}
+{"id": "I00851", "invoice_no": "22930733", "po_no": "4579000851", "items": [9, 10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 15.667151901998295, "tokens": 46, "error": ""}
+{"id": "I00852", "invoice_no": "S12678797", "po_no": "4579000852", "items": [9, 10, 11, 12], "totals": [13, 14, 15], "model": "qwen3:4b", "seconds": 18.49245351099853, "tokens": 53, "error": ""}
+{"id": "I00853", "invoice_no": "INV-26-07783", "po_no": "4577000853", "items": [10, 11, 12], "totals": [13, 14, 15], "model": "qwen3:4b", "seconds": 16.789659938000113, "tokens": 52, "error": ""}
+{"id": "I00854", "invoice_no": "INV-26-29017", "po_no": "4501000854", "items": [9], "totals": [10, 11, 12], "model": "qwen3:4b", "seconds": 13.806641052000487, "tokens": 45, "error": ""}
+{"id": "I00855", "invoice_no": "76003417", "po_no": "4506000855", "items": [9], "totals": [10, 11, 12], "model": "qwen3:4b", "seconds": 13.384624612001062, "tokens": 43, "error": ""}
+{"id": "I00856", "invoice_no": "B1/26/1694", "po_no": "4526000856", "items": [9], "totals": [10, 11, 12], "model": "qwen3:4b", "seconds": 13.392833309999332, "tokens": 45, "error": ""}
+{"id": "I00857", "invoice_no": "31712327", "po_no": "4583000857", "items": [9, 10], "totals": [11, 12, 13], "model": "qwen3:4b", "seconds": 14.573018738999963, "tokens": 46, "error": ""}
+{"id": "I00859", "invoice_no": "80564768", "po_no": "4519000859", "items": [9, 10, 11, 12, 13], "totals": [14, 15, 16], "model": "qwen3:4b", "seconds": 21.971912873999827, "tokens": 55, "error": ""}
+{"id": "I00860", "invoice_no": "81914660", "po_no": "4515000860", "items": [9], "totals": [10, 11, 12], "model": "qwen3:4b", "seconds": 13.824516390001008, "tokens": 43, "error": ""}

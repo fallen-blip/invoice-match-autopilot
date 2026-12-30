@@ -11,15 +11,17 @@ from .decide import Books
 from .extract import Reading, read_invoice
 from .llm import LLM
 
-# Numbers 1 to 100 were used to try out prompts and are left out. 101 to 200 train the item model, 201 to 500 set the
-# threshold, 501 to 800 are the test.
-# 801 to 860 come from suppliers with layouts that appear nowhere else.
-SPLITS = {"tuning": (101, 200), "calibration": (201, 500), "test": (501, 800), "new layouts": (801, 860)}
+# Invoice numbers per split. 1 to 100 were used to try out prompts and are left out.
+# 201 to 500 were the first calibration set. It refused to approve any threshold and exposed a missing case (see the
+# README), so it became tuning data, and 861 to 1260 were made fresh. 801 to 860 come from suppliers whose layouts
+# appear nowhere else.
+SPLITS = {"tuning": [(101, 500)], "calibration": [(501, 800), (861, 960)], "test": [(961, 1260)],
+          "new layouts": [(801, 860)]}
 
 
 def split_of(invoice_id: str) -> str:
     n = int(invoice_id[1:])
-    return next(name for name, (a, b) in SPLITS.items() if a <= n <= b)
+    return next((name for name, parts in SPLITS.items() if any(a <= n <= b for a, b in parts)), "prompt tries")
 
 
 def extract_all(llm: LLM, out: str, ids: list[str]) -> None:

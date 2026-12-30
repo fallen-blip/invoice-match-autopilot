@@ -47,7 +47,7 @@ def _replay(folder: str, expected: str) -> None:
 
     with tempfile.TemporaryDirectory() as tmp:
         store.DATA = Path(tmp)
-        store.write_world(world.build(7, 800, 60), 7, documents=False)
+        store.write_world(world.build(7, 800, 60, 400), 7, documents=False)
         for name in store.RECORDED:
             shutil.copy(Path(folder) / name, tmp)
         result = run(tmp)
@@ -71,10 +71,10 @@ def main() -> None:
     sub.add_parser("pages", help="read text from PDFs, OCR the scans")
     for name, text in (("extract", "first reader marks the rows"),
                        ("second", "larger model reads the ones whose checks failed"),
-                       ("baseline", "let the model decide alone, for comparison")):
+                       ("baseline", "larger model decides alone, for comparison")):
         c = sub.add_parser(name, help=text)
-        c.add_argument("--model", default="qwen3:4b" if name == "second" else "qwen3:1.7b")
-        c.add_argument("--ids", type=_ids, default=_ids("501-800" if name == "baseline" else "101-860"))
+        c.add_argument("--model", default="qwen3:1.7b" if name == "extract" else "qwen3:4b")
+        c.add_argument("--ids", type=_ids, default=_ids("961-1060" if name == "baseline" else "101-1260"))
     sub.add_parser("evaluate", help="train the matcher, set the threshold, score the test invoices")
     y = sub.add_parser("replay", help="the same evaluation from recorded model answers, no model needed")
     y.add_argument("--folder", default="recorded")
@@ -87,7 +87,7 @@ def main() -> None:
     a = p.parse_args()
 
     if a.cmd == "build":
-        store.write_world(world.build(a.seed, 800, 60), a.seed)
+        store.write_world(world.build(a.seed, 800, 60, 400), a.seed)
     elif a.cmd == "pages":
         store.read_pages()
     elif a.cmd in ("extract", "second", "baseline"):

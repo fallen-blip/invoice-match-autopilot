@@ -23,7 +23,7 @@ def write(r: dict, folder: str = "results") -> str:
              _row("Without the confidence threshold", t["no_threshold"]),
              _row("First reader only, no second model", t["first_reader_only"])]
     if t["llm_decides"]["invoices"]:
-        lines += [_row("The same model decides alone", t["llm_decides"]),
+        lines += [_row("The larger model decides alone", t["llm_decides"]),
                   _row("Autopilot on the same invoices", t["autopilot_same_invoices"])]
     n = r["new_layouts"]
     lines += ["", "## Suppliers with layouts never seen before", "", HEAD, _row("Autopilot", n), "",
@@ -52,7 +52,8 @@ def write(r: dict, folder: str = "results") -> str:
     lines += ["", "## Text on the page that asks for approval", "",
               "| | Bad invoices with such a text | Paid |", "|---|---:|---:|",
               f"| Autopilot | {inj['autopilot']['invoices']} | {inj['autopilot']['paid']} |",
-              f"| The same model decides alone | {inj['llm_decides']['invoices']} | {inj['llm_decides']['paid']} |", ""]
+              f"| The larger model decides alone | {inj['llm_decides']['invoices']} | {inj['llm_decides']['paid']} |",
+              ""]
     text = "\n".join(lines)
     Path(folder).mkdir(exist_ok=True)
     (Path(folder) / "summary.md").write_text(text)
