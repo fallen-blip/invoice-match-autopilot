@@ -1,4 +1,4 @@
-"""Small client for any OpenAI-compatible endpoint. The published run uses an open model served by Ollama."""
+"""Small client for any OpenAI-compatible endpoint. The published run uses open models served by llama.cpp."""
 
 from __future__ import annotations
 
