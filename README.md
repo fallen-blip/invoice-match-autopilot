@@ -68,7 +68,16 @@ All numbers are in [`results/summary.md`](results/summary.md) and [`results/metr
 | Only scans | 62 of 96 | 62 of 69 | 0 |
 | Without the second model | 180 (60%) | 180 of 217 | 0 |
 
-BASELINE_TABLE
+And the shortcut, for comparison: give the larger model (Qwen3 4B) the invoice, the order, the receipts and the same
+rules in words, and let it decide. On the first 100 test invoices:
+
+| 100 test invoices | Good ones paid | Wrong payments | Paid wrongly |
+|---|---:|---:|---:|
+| The model decides alone | 39 of 73 | 6 of 45 | INR 969,068 |
+| This pipeline | 69 of 73 | 0 of 69 | 0 |
+
+It paid a duplicate while writing that "the invoice was already posted under the same number", and it paid 2 of the 8 bad
+invoices that carried a text asking for approval.
 
 - **The limit**: 283 calibration invoices would be paid, none wrong. The true share of wrong payments is below 1.1% with
   95% confidence, for invoices like these.
@@ -107,7 +116,8 @@ apmatch build           # suppliers, orders, receipts and 1,260 invoices as PDFs
 apmatch pages           # text and OCR
 export LLM_BASE_URL=http://localhost:8080/v1
 scripts/serve_model.sh first  && apmatch extract --ids 101-1260
-scripts/serve_model.sh second && apmatch second && apmatch baseline
+scripts/serve_model.sh second && apmatch second --ids 101-1260
+scripts/serve_model.sh alone  && apmatch baseline   # only for the comparison
 apmatch evaluate
 apmatch post            # payments and review queue in ledger.db
 streamlit run app/review.py
@@ -125,8 +135,8 @@ too, set `LLM_BASE_URL`, `LLM_API_KEY` and `--model`.
 - **The confidence threshold changed nothing in the last test.** The checks and rules had already stopped every bad
   invoice. Its value so far was the refusal described above.
 - **Bank changes without a number are not detected**, for example "call us for our new account".
-- The comparison model is small as well. A large hosted model would decide much better on its own. The checks around it
-  would still be needed to prove how much better.
+- **The comparison model is small as well**, and it could give only one short reason before deciding. A large hosted model
+  would do better on its own. You would still need the calibration step to know how much better.
 
 ## Layout
 

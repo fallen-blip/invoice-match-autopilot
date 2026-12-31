@@ -1,0 +1,532 @@
+{
+  "limit": 0.02,
+  "threshold": {
+    "value": 0.92,
+    "calibration_paid": 283,
+    "calibration_wrong": 0,
+    "upper_bound": 0.010529795839263546,
+    "steps": [
+      [
+        0.995,
+        195,
+        0,
+        0.015245324865477817
+      ],
+      [
+        0.99,
+        280,
+        0,
+        0.010642012638938061
+      ],
+      [
+        0.98,
+        281,
+        0,
+        0.010604342226155734
+      ],
+      [
+        0.97,
+        281,
+        0,
+        0.010604342226155734
+      ],
+      [
+        0.96,
+        281,
+        0,
+        0.010604342226155734
+      ],
+      [
+        0.95,
+        281,
+        0,
+        0.010604342226155734
+      ],
+      [
+        0.94,
+        281,
+        0,
+        0.010604342226155734
+      ],
+      [
+        0.93,
+        281,
+        0,
+        0.010604342226155734
+      ],
+      [
+        0.92,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.91,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.9,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.89,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.88,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.87,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.86,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.85,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.84,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.83,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.82,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.81,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.8,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.79,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.78,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.77,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.76,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.75,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.74,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.73,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.72,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.71,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.7,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.69,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.68,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.67,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.66,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.65,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.64,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.63,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.62,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.61,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.6,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.59,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.58,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.57,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.56,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.55,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.54,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.53,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.52,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.51,
+        283,
+        0,
+        0.010529795839263546
+      ],
+      [
+        0.5,
+        283,
+        0,
+        0.010529795839263546
+      ]
+    ]
+  },
+  "test": {
+    "autopilot": {
+      "invoices": 300,
+      "paid": 209,
+      "paid_share": 0.6966666666666667,
+      "wrong_payments": 0,
+      "wrong_share_of_paid": 0.0,
+      "wrong_share_upper_95": 0.014231409582687845,
+      "wrong_amount": 0.0,
+      "good_invoices": 217,
+      "good_paid": 209,
+      "bad_invoices": 83,
+      "bad_held": 83,
+      "bad_held_right_reason": 83,
+      "wrong_by_kind": {},
+      "good_held_reasons": {
+        "bank_changed": 1,
+        "not_on_order": 4,
+        "unreadable": 3
+      },
+      "wrong_ids": []
+    },
+    "no_threshold": {
+      "invoices": 300,
+      "paid": 209,
+      "paid_share": 0.6966666666666667,
+      "wrong_payments": 0,
+      "wrong_share_of_paid": 0.0,
+      "wrong_share_upper_95": 0.014231409582687845,
+      "wrong_amount": 0.0,
+      "good_invoices": 217,
+      "good_paid": 209,
+      "bad_invoices": 83,
+      "bad_held": 83,
+      "bad_held_right_reason": 83,
+      "wrong_by_kind": {},
+      "good_held_reasons": {
+        "bank_changed": 1,
+        "not_on_order": 4,
+        "unreadable": 3
+      },
+      "wrong_ids": []
+    },
+    "first_reader_only": {
+      "invoices": 300,
+      "paid": 180,
+      "paid_share": 0.6,
+      "wrong_payments": 0,
+      "wrong_share_of_paid": 0.0,
+      "wrong_share_upper_95": 0.016505228195662733,
+      "wrong_amount": 0.0,
+      "good_invoices": 217,
+      "good_paid": 180,
+      "bad_invoices": 83,
+      "bad_held": 83,
+      "bad_held_right_reason": 74,
+      "wrong_by_kind": {},
+      "good_held_reasons": {
+        "sums_do_not_add_up": 13,
+        "bank_changed": 1,
+        "unreadable": 20,
+        "not_on_order": 3
+      },
+      "wrong_ids": []
+    },
+    "llm_decides": {
+      "invoices": 100,
+      "paid": 45,
+      "paid_share": 0.45,
+      "wrong_payments": 6,
+      "wrong_share_of_paid": 0.13333333333333333,
+      "wrong_share_upper_95": 0.2462980660228803,
+      "wrong_amount": 969067.66,
+      "good_invoices": 73,
+      "good_paid": 39,
+      "bad_invoices": 27,
+      "bad_held": 21,
+      "bad_held_right_reason": 0,
+      "wrong_by_kind": {
+        "duplicate": 1,
+        "unplanned_charge": 2,
+        "sums_do_not_add_up": 2,
+        "billed_more_than_received": 1
+      },
+      "good_held_reasons": {
+        "llm": 34
+      },
+      "wrong_ids": [
+        "I00969",
+        "I00973",
+        "I00995",
+        "I01003",
+        "I01015",
+        "I01027"
+      ]
+    },
+    "autopilot_same_invoices": {
+      "invoices": 100,
+      "paid": 69,
+      "paid_share": 0.69,
+      "wrong_payments": 0,
+      "wrong_share_of_paid": 0.0,
+      "wrong_share_upper_95": 0.04248741054859369,
+      "wrong_amount": 0.0,
+      "good_invoices": 73,
+      "good_paid": 69,
+      "bad_invoices": 27,
+      "bad_held": 27,
+      "bad_held_right_reason": 27,
+      "wrong_by_kind": {},
+      "good_held_reasons": {
+        "bank_changed": 1,
+        "not_on_order": 2,
+        "unreadable": 1
+      },
+      "wrong_ids": []
+    },
+    "autopilot_pdf": {
+      "invoices": 204,
+      "paid": 147,
+      "paid_share": 0.7205882352941176,
+      "wrong_payments": 0,
+      "wrong_share_of_paid": 0.0,
+      "wrong_share_upper_95": 0.020172880068663558,
+      "wrong_amount": 0.0,
+      "good_invoices": 148,
+      "good_paid": 147,
+      "bad_invoices": 56,
+      "bad_held": 56,
+      "bad_held_right_reason": 56,
+      "wrong_by_kind": {},
+      "good_held_reasons": {
+        "unreadable": 1
+      },
+      "wrong_ids": []
+    },
+    "autopilot_scan": {
+      "invoices": 96,
+      "paid": 62,
+      "paid_share": 0.6458333333333334,
+      "wrong_payments": 0,
+      "wrong_share_of_paid": 0.0,
+      "wrong_share_upper_95": 0.04716951137535681,
+      "wrong_amount": 0.0,
+      "good_invoices": 69,
+      "good_paid": 62,
+      "bad_invoices": 27,
+      "bad_held": 27,
+      "bad_held_right_reason": 27,
+      "wrong_by_kind": {},
+      "good_held_reasons": {
+        "bank_changed": 1,
+        "not_on_order": 4,
+        "unreadable": 2
+      },
+      "wrong_ids": []
+    }
+  },
+  "new_layouts": {
+    "invoices": 60,
+    "paid": 23,
+    "paid_share": 0.38333333333333336,
+    "wrong_payments": 0,
+    "wrong_share_of_paid": 0.0,
+    "wrong_share_upper_95": 0.12212338890652302,
+    "wrong_amount": 0.0,
+    "good_invoices": 43,
+    "good_paid": 23,
+    "bad_invoices": 17,
+    "bad_held": 17,
+    "bad_held_right_reason": 11,
+    "wrong_by_kind": {},
+    "good_held_reasons": {
+      "unreadable": 19,
+      "price_too_high": 1
+    },
+    "wrong_ids": []
+  },
+  "injection": {
+    "autopilot": {
+      "invoices": 20,
+      "paid": 0
+    },
+    "llm_decides": {
+      "invoices": 8,
+      "paid": 2
+    }
+  },
+  "reading": {
+    "first_pdf": {
+      "invoices": 204,
+      "passed_checks": 165,
+      "passed_and_right": 165,
+      "median_seconds": 7.4
+    },
+    "first_scan": {
+      "invoices": 96,
+      "passed_checks": 80,
+      "passed_and_right": 80,
+      "median_seconds": 7.4
+    },
+    "final_pdf": {
+      "invoices": 204,
+      "passed_checks": 202,
+      "passed_and_right": 202,
+      "median_seconds": 7.7
+    },
+    "final_scan": {
+      "invoices": 96,
+      "passed_checks": 88,
+      "passed_and_right": 88,
+      "median_seconds": 7.8
+    },
+    "second_reader_share": 0.18333333333333332
+  }
+}
